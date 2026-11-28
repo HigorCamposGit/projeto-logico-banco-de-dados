@@ -97,8 +97,8 @@ erDiagram
     }
 ```
 	
-	---
-	3. Perguntas Respondidas em queries.sql
+
+3.Perguntas Respondidas em queries.sql
 Produtos por categoria e preço (SELECT, WHERE, ORDER BY): lista produtos de Eletrônicos e Informática com preço a partir de R$ 1.500,00 em ordem decrescente.
 
 Valor líquido por pedido (Atributo derivado + JOIN): calcula subtotal_itens - desconto + valor_frete e exibe a identificação do cliente.
@@ -113,6 +113,7 @@ Relação de fornecedores e produtos (JOIN): lista os produtos vinculados a cada
 
 Pagamentos e entregas acima de R$ 2.000,00 (JOIN, GROUP BY, HAVING): consolida métodos de pagamento, total pago, status de entrega e código de rastreio.
 
+---
 4. Estrutura do Repositório
 Plaintext
 projeto-logico-ecommerce/
@@ -120,11 +121,24 @@ projeto-logico-ecommerce/
 ├── insert.sql        # Carga de dados de teste
 ├── queries.sql       # Consultas SQL com as cláusulas exigidas
 └── README.md         # Documentação e diagrama lógico
-5. Como Executar (MySQL)
+
+---
+
+6. Como Executar (MySQL)
 Salve todos os arquivos em UTF-8 e, no terminal dentro da pasta do projeto, execute:
 
 Bash
-mysql -u root -p < schema.sql
-mysql -u root -p < insert.sql
-mysql -u root -p < queries.sql
-	---
+`mysql -u root -p < schema.sql`
+`mysql -u root -p < insert.sql`
+`mysql -u root -p < queries.sql`
+
+---
+
+## 🤝 Conecte-se Comigo
+
+<p align="center">
+  <img src="https://github.com/HigorCamposGit.png" width="100px" style="border-radius: 50%;" alt="Foto de Higor de Campos" /><br />
+  <b>Projeto atualizado por:</b> <a href="https://github.com/HigorCamposGit">Higor de Campos</a>
+</p>
+
+---
