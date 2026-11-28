@@ -1,6 +1,6 @@
-# Construindo seu Primeiro Projeto Lógico de Banco de Dados
+# Construindo Primeiro Projeto Lógico de Banco de Dados
 
-Projeto desenvolvido para o desafio **Construindo seu Primeiro Projeto Lógico de Banco de Dados** (DIO), aplicando o mapeamento lógico para o cenário de e-commerce com foco em integridade referencial, restrições (`PK`, `FK`, `UNIQUE`, `CHECK`), persistência de dados de teste e consultas SQL analíticas em **MySQL**.
+Projeto desenvolvido para o desafio da **Formação SQL Database Specialist** (DIO), aplicando o mapeamento lógico, com foco em integridade referencial, restrições (`PK`, `FK`, `UNIQUE`, `CHECK`), persistência de dados de teste e consultas SQL analíticas em **MySQL**.
 
 ## 1. Contexto e Refinamentos do Modelo Lógico
 
@@ -95,6 +95,7 @@ erDiagram
         string codigo_rastreamento
         datetime data_atualizacao
     }
+```
 	
 	---
 	3. Perguntas Respondidas em queries.sql
